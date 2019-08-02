@@ -1,0 +1,10 @@
+**Welcome to the SeleniumFramework wiki!**
+----
+
+Framework allows to use custom WebElements on PageObjects
+
+[[PageObject start page Expample:|PageObject start page Expample]]
+
+[[MainPage Example:|PageObject main page Example]]
+
+
