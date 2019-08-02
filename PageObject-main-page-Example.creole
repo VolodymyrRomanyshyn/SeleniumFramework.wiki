@@ -8,7 +8,7 @@ public class HomePage : BasePage, ILoad
         [XPath("//button[@id='your locators']")] public BaseElement Widgets;
         // your elements here
 
-        public FHOHomePage(BaseDriver baseDriver) : base(baseDriver)
+        public HomePage(BaseDriver baseDriver) : base(baseDriver)
         {
         }
 
