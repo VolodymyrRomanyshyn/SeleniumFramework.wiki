@@ -1,7 +1,11 @@
-# Welcome to the SeleniumFramework wiki!
+* Welcome to the SeleniumFramework wiki!
 
-***
-## PageObject examples:
+** PageObject examples:
+
+
+
+
+(({code here}))
 
 public class LoginPage : BasePage, ILoad
     {
@@ -9,7 +13,7 @@ public class LoginPage : BasePage, ILoad
         [Id("Password")] public TextInputField Password;
         [Id("btnLogin")] public Button Login;
 
-        public LoginPage() : base(new BaseDriver(FHOSettings.PageSettings), "http://youraddress.here")
+        public LoginPage() : base(new BaseDriver(Settings.PageSettings), "http://youraddress.here")
         {
         }
 
