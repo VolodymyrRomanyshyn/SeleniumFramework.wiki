@@ -1,0 +1,20 @@
+//WebEelement Attibutes://
+
+# ClassName
+# CssSelector
+# Id
+# LinkText
+# Name
+# PartialLinkText
+# TagName
+# XPath
+
+// Expamples://
+
+{{{
+[XPath("//*[@class = 'icon-logo']/..")] public Button Logo;
+[TagName("yourTagName")] public Button Logo;
+... 
+etc.
+
+}}}
