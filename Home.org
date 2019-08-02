@@ -1,32 +1,31 @@
-* Welcome to the SeleniumFramework wiki!
+Welcome to the SeleniumFramework wiki!
 
-** PageObject examples:
-
-
+PageObject examples:
 
 
-(({code here}))
-
-public class LoginPage : BasePage, ILoad
+=
+public class FHOLoginPage : BasePage, ILoad
     {
         [Id("UserName")] public TextInputField UserName;
         [Id("Password")] public TextInputField Password;
-        [Id("btnLogin")] public Button Login;
+        [Id("btnLogin")] public Button btnLogin;
 
-        public LoginPage() : base(new BaseDriver(Settings.PageSettings), "http://youraddress.here")
+        public FHOLoginPage() : base(new BaseDriver(FHOSettings.PageSettings), "http://127.0.0.1")
         {
         }
 
         public bool IsLoaded() =>
             UserName.IsVisible() &&
             Password.IsVisible() &&
-            Login.IsVisible();
+            btnLogin.IsVisible();
 
         public IBasePage CorrectLogin(FHOUser user)
         {
             UserName.SendString(user.UserName);
             Password.SendString(user.Password);
-            Login.Click();
+            btnLogin.Click();
             return Page<FHOHomePage>();
         }
+
     }
+=
