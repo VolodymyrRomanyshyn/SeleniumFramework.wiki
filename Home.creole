@@ -1,6 +1,8 @@
 **Welcome to the SeleniumFramework wiki!**
 ----
 
+[[BaseDriver Settings example:|BaseDriver Settings example]]
+
 **Framework allows to use custom WebElements on PageObjects:**
 
 [[PageObject start page Expample:|PageObject start page Expample]]
