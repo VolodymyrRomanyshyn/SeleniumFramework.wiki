@@ -1,0 +1,48 @@
+//Settings class//
+
+
+//Initialization of BaseDriver can be made with settings: Settings.PageSettings//
+
+//Settings class://
+{{{
+public static class Settings
+    {
+        public static ISettings PageSettings => new PageSettings();
+    }
+
+}}}
+
+//PageSettings class://
+
+{{{
+public class PageSettings : ISettings
+    {
+        public TimeSpan TimeWait => TimeSpan.FromSeconds(25);
+        public TimeSpan ReportTimeWait => TimeSpan.FromSeconds(120);
+        public string Browser => "chrome";
+    }
+}}}
+
+There are three parameters can be set for BaseDriver:
+* TimeWait -- waiting time for all elements on the page
+* ReportTimeWait -- waiting time for all ReportPages
+* Browser -- type of browser
+
+//Example of PageObjects//
+
+{{{
+
+public class LoginPage : BasePage, ILoad
+    {
+        // your elements here
+        [Id("UserName")] public TextInputField UserName;
+        
+        public FHOLoginPage() : base(new BaseDriver(Settings.PageSettings), "http://your.linkhere.com")
+        {
+        }
+
+        public bool IsLoaded() =>
+            UserName.IsVisible();
+    }
+
+}}}
