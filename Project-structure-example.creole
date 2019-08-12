@@ -1,0 +1,23 @@
+Create solution with two projects:
+
+**Solution**
+* Model
+* Tests
+
+NuGet package dependencies:
+----
+**  1. Model**
+----
+* SeleniumFramework
+* NLog
+* NETStandard.Library
+----
+**  2. Tests**
+----
+* Microsoft.NET.Test.Sdk
+* Microsoft.NETCore.App
+* NUnit
+* NUnit3TestAdapter
+* Selenium.Chrome.WebDriver
+* Selenium.Firefox.WebDriver
+* Model (added dependency for the project) 
