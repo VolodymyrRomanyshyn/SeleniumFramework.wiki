@@ -32,17 +32,36 @@ There are three parameters can be set for BaseDriver:
 
 {{{
 
-public class LoginPage : BasePage, ILoad
+public class YourPage : BasePage, ILoad
     {
         // your elements here
         [Id("UserName")] public TextInputField UserName;
         
-        public FHOLoginPage() : base(new BaseDriver(Settings.PageSettings), "http://your.linkhere.com")
+        public YourPage() : base(driver)
         {
         }
 
         public bool IsLoaded() =>
-            UserName.IsVisible();
+            UserName.IsVisible;
+    }
+
+}}}
+
+//Example of Reports PageObjects//
+
+{{{
+
+public class YourReportPage: BaseReportPage, ILoad
+    {
+        // your elements here
+        [Id("UserName")] public TextInputField UserName;
+        
+        public YourReportPage() : base(driver)
+        {
+        }
+
+        public bool IsLoaded() =>
+            UserName.IsVisible;
     }
 
 }}}
