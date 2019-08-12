@@ -1,6 +1,8 @@
 **Welcome to the SeleniumFramework wiki!**
 ----
 
+[[Project structure example:|Project structure example]]
+
 [[BaseDriver Settings example:|BaseDriver Settings example]]
 
 **Framework allows to use custom WebElements on PageObjects:**
