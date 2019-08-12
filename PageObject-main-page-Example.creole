@@ -13,9 +13,9 @@ public class HomePage : BasePage, ILoad
         }
 
         public bool IsLoaded() =>
-            DashBoard.IsVisible() &&
-            Widgets.IsVisible() &&
-            Logo.IsVisible();
+            DashBoard.IsVisible &&
+            Widgets.IsVisible &&
+            Logo.IsVisible;
             // verifying if page is loaded here
 
     }
