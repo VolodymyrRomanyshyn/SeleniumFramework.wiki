@@ -12,9 +12,9 @@ public class LoginPage : BasePage, ILoad
         }
 
         public bool IsLoaded() =>
-            UserName.IsVisible() &&
-            Password.IsVisible() &&
-            Login.IsVisible();
+            UserName.IsVisible &&
+            Password.IsVisible &&
+            Login.IsVisible;
 
         public IBasePage CorrectLogin(User user)
         {
