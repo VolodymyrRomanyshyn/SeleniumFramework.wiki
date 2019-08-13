@@ -37,7 +37,7 @@ public class YourPage : BasePage, ILoad
         // your elements here
         [Id("UserName")] public TextInputField UserName;
         
-        public YourPage() : base(driver)
+        public YourPage() : base(new BaseDriver(Settings.PageSettings), "http:YourLink.com")
         {
         }
 
